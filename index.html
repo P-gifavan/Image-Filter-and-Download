@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image Upload & Filter App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Image Upload & Filter App</h1>
+
+    <input type="file" id="imageUpload" accept="image/*">
+
+    <div class="image-container">
+      <img id="uploadedImage" src="" alt="Upload an Image">
+      <canvas id="canvas" style="display:none;"></canvas>
+    </div>
+
+    <div class="filters">
+      <label>Brightness: <span id="brightnessVal">100%</span></label>
+      <input type="range" id="brightness" min="0" max="200" value="100">
+
+      <label>Contrast: <span id="contrastVal">100%</span></label>
+      <input type="range" id="contrast" min="0" max="200" value="100">
+
+      <label>Grayscale: <span id="grayscaleVal">0%</span></label>
+      <input type="range" id="grayscale" min="0" max="100" value="0">
+
+      <label>Blur: <span id="blurVal">0px</span></label>
+      <input type="range" id="blur" min="0" max="10" value="0">
+
+      <label>Sepia: <span id="sepiaVal">0%</span></label>
+      <input type="range" id="sepia" min="0" max="100" value="0">
+    </div>
+
+    <div class="actions">
+      <button id="resetBtn">Reset Filters</button>
+      <button id="downloadBtn">Download Image</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
